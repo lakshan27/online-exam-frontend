@@ -1,0 +1,162 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* BODY */
+body {
+  background: #f4f6f9;
+}
+
+/* PAGE CONTAINER */
+div {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADINGS */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+h3 {
+  margin: 15px 0;
+  color: #333;
+}
+
+/* NAVBAR FIX SPACE */
+.navbar {
+  width: 100%;
+}
+
+/* CARD STYLE */
+.exam-card,
+.reg-card {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* ADMIN PANEL */
+.admin-panel {
+  background: #fff5f5;
+  border-left: 5px solid red;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+/* INPUTS */
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  background: #007bff;
+  color: white;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* DELETE BUTTON */
+button.delete {
+  background: red;
+}
+
+button.delete:hover {
+  background: darkred;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #007bff;
+  color: white;
+  border-radius: 10px;
+}
+
+/* ========================= */
+/* 📱 MOBILE */
+/* ========================= */
+@media (max-width: 600px) {
+
+  div {
+    padding: 10px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+}
+
+/* ========================= */
+/* 📲 TABLET */
+/* ========================= */
+@media (max-width: 900px) {
+
+  div {
+    max-width: 95%;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* ========================= */
+/* 💻 DESKTOP */
+/* ========================= */
+@media (min-width: 901px) {
+
+  div {
+    max-width: 1000px;
+  }
+}
+.navbar img {
+  width: 50px;
+  height: 50px;          /* make it square */
+  object-fit: cover;     /* keep image nicely fitted */
+  border-radius: 12px;   /* rounded corners */
+  border: 2px solid #fff; /* optional white border */
+  padding: 4px;          /* space inside border */
+  background: white;     /* helps if logo has transparency */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  margin-right: 10px;
+}
